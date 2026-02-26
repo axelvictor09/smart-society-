@@ -1,7 +1,7 @@
 {
-  "name": "Smart Campus Issue Reporter",
-  "short_name": "Smart Campus",
-  "description": "Report campus issues. Track resolutions. Make your campus better.",
+  "name": "Smart Society Issue Reporter",
+  "short_name": "Smart Society",
+  "description": "Report society issues. Track resolutions. Make your society better.",
   "start_url": "/dashboard",
   "display": "standalone",
   "background_color": "#ffffff",

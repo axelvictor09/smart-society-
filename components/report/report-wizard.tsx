@@ -72,12 +72,21 @@ export function ReportWizard() {
     setSubmitting(true)
 
     try {
-      const user = auth.currentUser
-      if (!user) {
-        throw new Error("User not authenticated")
+      // Check if Firebase is properly initialized
+      if (!db) {
+        throw new Error("Database not initialized. Please check your Firebase configuration.")
+      }
+      
+      if (!auth) {
+        throw new Error("Authentication not initialized. Please check your Firebase configuration.")
       }
 
-      await addDoc(collection(db!, "reports"), {
+      const user = auth.currentUser
+      if (!user) {
+        throw new Error("User not authenticated. Please sign in to submit a report.")
+      }
+
+      await addDoc(collection(db, "reports"), {
         category: formData.category,
         location: formData.location,
         description: formData.description,
@@ -93,9 +102,10 @@ export function ReportWizard() {
 
       // ✅ SAFE NAVIGATION
       window.location.assign("/dashboard")
-    } catch (err) {
+    } catch (err: any) {
       console.error("Report submission failed:", err)
-      alert("Submission failed. Please try again.")
+      // Show the specific error message to help debug
+      alert(err.message || "Submission failed. Please try again.")
     } finally {
       setSubmitting(false)
     }

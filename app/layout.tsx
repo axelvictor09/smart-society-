@@ -9,28 +9,28 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://smartcampus.example.com"),
-  title: "Smart Campus Issue Reporter",
-  description: "Report campus issues. Track resolutions. Make your campus better.",
+  metadataBase: new URL("https://smartsociety.example.com"),
+  title: "Smart Society Issue Reporter",
+  description: "Report society issues. Track resolutions. Make your society better.",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "Smart Campus",
+    title: "Smart Society",
   },
   formatDetection: {
     telephone: false,
   },
   openGraph: {
     type: "website",
-    siteName: "Smart Campus Issue Reporter",
-    title: "Smart Campus Issue Reporter",
-    description: "Report campus issues. Track resolutions. Make your campus better.",
+    siteName: "Smart Society Issue Reporter",
+    title: "Smart Society Issue Reporter",
+    description: "Report society issues. Track resolutions. Make your society better.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Smart Campus Issue Reporter",
-    description: "Report campus issues. Track resolutions. Make your campus better.",
+    title: "Smart Society Issue Reporter",
+    description: "Report society issues. Track resolutions. Make your society better.",
   },
 };
 

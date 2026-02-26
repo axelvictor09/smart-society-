@@ -111,7 +111,7 @@ export default function AdminPage() {
             Admin Overview
           </h1>
           <p className="text-muted-foreground">
-            Monitor campus health and issue resolution metrics.
+            Monitor society health and issue resolution metrics.
           </p>
         </div>
         <div className="flex gap-4">

@@ -37,14 +37,14 @@ export function Navbar() {
           <Link href="/" className="flex items-center gap-3">
             <Image
               src="/pic1.jpeg"
-              alt="Smart Campus Logo"
+              alt="Smart Society Logo"
               width={36}
               height={36}
               priority
               className="rounded-md object-cover"
             />
             <span className="font-semibold text-lg hidden sm:block">
-              Smart Campus
+              Smart Society
             </span>
           </Link>
 

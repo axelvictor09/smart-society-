@@ -165,10 +165,10 @@ export default function LoginPage() {
         <div className="absolute inset-0 flex items-center justify-center p-12">
           <div className="max-w-md space-y-4 text-center">
             <div className="text-3xl font-bold tracking-tight text-primary">
-              Smart Campus
+              Smart Society
             </div>
             <p className="text-muted-foreground text-lg">
-              Join thousands of students making their campus safer and better every day.
+              Join thousands of people making their society safer and better every day.
             </p>
           </div>
         </div>

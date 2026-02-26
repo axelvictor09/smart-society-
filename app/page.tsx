@@ -51,7 +51,7 @@ const features = [
     icon: MapPin,
     title: "Location Mapping",
     description:
-      "Interactive heatmaps show issue hotspots across campus for better resource allocation.",
+      "Interactive heatmaps show issue hotspots across society for better resource allocation.",
   },
 ];
 
@@ -90,19 +90,19 @@ export default function LandingPage() {
         <div className="max-w-5xl mx-auto text-center relative">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-muted text-muted-foreground text-sm font-medium mb-6">
             <Zap className="h-4 w-4" />
-            Making campus life better, one issue at a time
+            Making society life better, one issue at a time
           </div>
 
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight mb-6">
-            Report campus issues.
+            Report society issues.
             <br />
             <span className="text-primary">Track resolutions.</span>
             <br />
-            Make your campus better.
+            Make your society better.
           </h1>
 
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-10">
-            The smartest way to report and track campus issues. From broken
+            The smartest way to report and track society issues. From broken
             lights to maintenance requests—everything in one place.
           </p>
 
@@ -144,7 +144,7 @@ export default function LandingPage() {
               How it works
             </h2>
             <p className="text-muted-foreground max-w-xl mx-auto">
-              Three simple steps to a better campus experience
+              Three simple steps to a better society experience
             </p>
           </div>
 
@@ -178,7 +178,7 @@ export default function LandingPage() {
               Everything you need
             </h2>
             <p className="text-muted-foreground max-w-xl mx-auto">
-              Powerful features designed to make campus issue reporting seamless
+              Powerful features designed to make society issue reporting seamless
             </p>
           </div>
 
@@ -208,7 +208,7 @@ export default function LandingPage() {
               Ready to make a difference?
             </h2>
             <p className="text-muted-foreground max-w-lg mx-auto mb-8">
-              Join hundreds of students already making their campus better.
+              Join hundreds of people already making their society better.
               Start reporting issues today.
             </p>
             <Button
@@ -233,10 +233,10 @@ export default function LandingPage() {
               <div className="h-8 w-8 rounded-lg bg-muted flex items-center justify-center">
                 <span className="text-muted-foreground font-bold text-sm">SC</span>
               </div>
-              <span className="font-semibold">Smart Campus</span>
+              <span className="font-semibold">Smart Society</span>
             </div>
             <p className="text-sm text-muted-foreground">
-              © 2024 Smart Campus Issue Reporter. Built with ❤️ for hackathon.
+              © 2024 Smart Society Issue Reporter. Built with ❤️ for hackathon.
             </p>
           </div>
         </div>

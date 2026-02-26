@@ -23,7 +23,7 @@ export default function EmergencyPage() {
                     </h1>
                     <p className="text-muted-foreground text-lg leading-relaxed">
                         Use this for immediate threats to safety, fire, or medical emergencies.
-                        This will alert campus security immediately.
+                        This will alert society security immediately.
                     </p>
                 </div>
 
@@ -33,7 +33,7 @@ export default function EmergencyPage() {
                         className="w-full h-16 text-lg font-semibold bg-destructive text-destructive-foreground hover:bg-destructive/90 shadow-lg shadow-destructive/20 scale-100 hover:scale-[1.02] transition-transform"
                     >
                         <Phone className="w-5 h-5 mr-3" />
-                        Call Campus Security
+                        Call Society Security
                     </Button>
 
                     <Button
